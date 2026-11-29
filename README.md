@@ -3,6 +3,7 @@
 ## Project Overview
 Analyzed bank loan performance across borrower segments to identify key risk factors and support more informed lending decisions.
 
+
 ## Clean up Process
 - Fixed decimal numbers to be even instead of being a long string
 - Fixed the names in the rows as they we're misspelled and not properly capitalization
