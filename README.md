@@ -1,7 +1,5 @@
 # Bank Loan Insights on Borrower Risk Factors and Approval Trends
-
-## Project Overview
-Analyzed bank loan performance across borrower segments to identify key risk factors and support more informed lending decisions.
+An excel analysis of borrower data to find which risk factors best predict loan default and whether the bank's risk tiers do their job, using Excel pivot tables and charts
 
 ## Business Problem
 Loan defaults cost banks money, but overly strict lending turns away good customers. This project analyzes borrower data to answer:
@@ -15,10 +13,14 @@ Before building my models, I explored the dataset to better understand the chara
 - Checked for missing values
 - Reviewed the data types
 - Renaming columns for readability
-- Creating visualisations to identify potential patterns
+- Creating visualisations to identify potential pattern
 
-<img width="1654" height="992" alt="BL_Clust_V6" src="https://github.com/user-attachments/assets/ee9d9565-4ac9-4891-bae4-f9f2c71dbf1e" />
-The risk tiers identify the highest-risk group well (severe risk defaults at ~55%), but low, moderate, and high tiers show nearly identical default rates (~25%). Recommendation: recalibrate the middle tiers so they better separate borrowers.
+## Severe Risk Borrowers Default at More Than Twice the Rate of Any Other Tier
+This clustered bar chart compares the average default across the four tiers
+<img width="1654" height="992" alt="Bar chart of average default rate by risk tier low 25 3%, moderate 26 5%, high 25 5%, severe 54 5%" src="https://github.com/user-attachments/assets/3a3b5335-5a25-4747-a1b8-cdb9677f0aef" />
+**Takeaway:** The risk tiers identify the highest-risk group well (severe risk defaults at ~54.5%), but low, moderate, and high tiers show nearly identical default rates (~25%). The middle tiers don't separate borrowers by risk, so the bank may want to recalibrate them.
+
+**Note:** The severe tier is only about 2% of borrowers, so its rate rests on a small sample. 
 
 <img width="2291" height="1442" alt="BL_Pie_V4" src="https://github.com/user-attachments/assets/b079de24-a153-4a56-b91e-54d3dc710678" />
 
