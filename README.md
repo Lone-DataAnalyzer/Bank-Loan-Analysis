@@ -50,8 +50,9 @@ This pie chart shows the borrowers share in each risk tier
 This bar chart shows the average default rate for each debt-to-income (DTI) group
 <img width="1653" height="992" alt="AVG Default Rate by Income Group" src="https://github.com/user-attachments/assets/6c7c6ef3-6f30-4b08-ba23-60d3d42700d8" />
 **Takeaway:** Debt-to-income ratio is the strongest predictor of default in this dataset. Borrowers with a ratio under 5 default at about 10%, compared with 79% for those at 25 or above. The rate climbs steadily through the first four bands, flattens between 15-20 and 20-25 (47% vs. 48%), then jumps again at 25+. This separates borrowers far better than the existing risk tiers, where three of the four tiers sit near 25%.
-##
+
 **Note:** The 25+ band is the smallest group, so its rate is less certain than the others.
+##
 ## Most Borrowers have under 10 Years with their Current Employer
 This line chart shows how many borrowers fall into each band of years with their current employer.
 <img width="1653" height="1035" alt="Borrowers by Years with Current Emp" src="https://github.com/user-attachments/assets/60d9bd81-9592-4ba8-9df1-8ded1b66e8ac" />
