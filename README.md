@@ -22,7 +22,10 @@ This clustered bar chart compares the average default across the four tiers
 
 **Note:** The severe tier is only about 2% of borrowers, so its rate rests on a small sample. 
 
-<img width="2291" height="1442" alt="BL_Pie_V4" src="https://github.com/user-attachments/assets/b079de24-a153-4a56-b91e-54d3dc710678" />
+## Most Borrowers Fall into Low & Moderate Risk Tiers
+This pie chart shows the borrowers share in each risk tier
+<img width="2291" height="1442" alt="Pie chart of borrowers by risk tier" src="https://github.com/user-attachments/assets/5a5e850c-fb20-42a8-a75e-d4b581937997" />
+**Takeaway:** Only 8% of borrowers are in high & severe risk tiers, with 2% being in the severe tier exactly. while the rest of the borrowers being in low & moderate risk tier by 92%
 
 
 
