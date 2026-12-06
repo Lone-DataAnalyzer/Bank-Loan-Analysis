@@ -8,6 +8,25 @@ Loan defaults cost banks money, but overly strict lending turns away good custom
 - Does the bank's risk tier system accurately separate low-risk from high-risk borrowers?
 - Where should the bank tighten or relax lending criteria?
 
+## Dataset 
+This project uses a public dataset from Kaggle by Zahra Zolghadr
+
+Link:https://www.kaggle.com/datasets/zahrazolghadr/bank-loan-cleaned-ver1
+
+This dataset contains 1150 borrowers
+|Column|Description|
+|------|-----------|
+|Age|The age of the borrowers|
+|Education|Years of education|
+|Employment|Years of employment|
+|Address|Years lived at address|
+|Income|Total income made|
+|Debtinc|Total debt to income|
+|Creddebt|Total credit debt|
+|Othdebt|Total debt|
+|Default|Default rate 0/1|
+|Risk tiers|risk of debt gained|
+
 ## Exploratory Dataset
 Before building my models, I explored the dataset to better understand the characteristics.
 - Checked for missing values
@@ -38,8 +57,7 @@ This line chart shows how many borrowers fall into each band of years with their
 <img width="1653" height="1035" alt="Borrowers by Years with Current Emp" src="https://github.com/user-attachments/assets/60d9bd81-9592-4ba8-9df1-8ded1b66e8ac" />
 **Takeaway:** The number of borrowers falls steadily as time with the employer rises. Borrowers with under 5 years are the largest group (244), and about 63% have under 10 years. Only 43 borrowers have 20 or more years, so the longest-tenure band is the smallest group in the data.
 ##
-## Data sources
-This dataset used for analysis has been downloaded from another analyst user from Kaggle
+
 
 
 
