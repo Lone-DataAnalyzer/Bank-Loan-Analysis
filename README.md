@@ -21,15 +21,19 @@ This clustered bar chart compares the average default across the four tiers
 **Takeaway:** The risk tiers identify the highest-risk group well (severe risk defaults at ~54.5%), but low, moderate, and high tiers show nearly identical default rates (~25%). The middle tiers don't separate borrowers by risk, so the bank may want to recalibrate them.
 
 **Note:** The severe tier is only about 2% of borrowers, so its rate rests on a small sample. 
-
+##
 ## Most Borrowers Fall into Low & Moderate Risk Tiers
 This pie chart shows the borrowers share in each risk tier
 <img width="2291" height="1442" alt="Pie chart of borrowers by risk tier" src="https://github.com/user-attachments/assets/5a5e850c-fb20-42a8-a75e-d4b581937997" />
 **Takeaway:** Only 8% of borrowers are in high & severe risk tiers, with 2% being in the severe tier exactly. while the rest of the borrowers being in low & moderate risk tier by 92%
+##
+## Default Rate rises as Debt to Income increases
+This bar chart shows the average default rate for each debt-to-income (DTI) group
+<img width="1653" height="992" alt="AVG Default Rate by Income Group" src="https://github.com/user-attachments/assets/6c7c6ef3-6f30-4b08-ba23-60d3d42700d8" />
+**Takeaway:** Debt-to-income ratio is the strongest predictor of default in this dataset. Borrowers with a ratio under 5 default at about 10%, compared with 79% for those at 25 or above. The rate climbs steadily through the first four bands, flattens between 15-20 and 20-25 (47% vs. 48%), then jumps again at 25+. This separates borrowers far better than the existing risk tiers, where three of the four tiers sit near 25%.
 
-
-
-
+**Note:** The 25+ band is the smallest group, so its rate is less certain than the others.
+##
 
 ## Data sources
 This dataset used for analysis has been downloaded from another analyst user from Kaggle
