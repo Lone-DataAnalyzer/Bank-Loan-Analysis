@@ -57,8 +57,34 @@ This line chart shows how many borrowers fall into each band of years with their
 <img width="1653" height="1035" alt="Borrowers by Years with Current Emp" src="https://github.com/user-attachments/assets/60d9bd81-9592-4ba8-9df1-8ded1b66e8ac" />
 **Takeaway:** The number of borrowers falls steadily as time with the employer rises. Borrowers with under 5 years are the largest group (244), and about 63% have under 10 years. Only 43 borrowers have 20 or more years, so the longest-tenure band is the smallest group in the data.
 ##
+## Tools & Methods
+Used excel, grouping, pivot tables & charts for table organization and aggregation
+##
+## Data Cleaning
 
-
-
+- Added a risk tier column for better and efficient analysis 
+- 150 of the 850 records (the prospective applicants) had no `default` value, so default rates are calculated from the 700 borrowers with known outcomes
+- Income, debt-to-income ratio, and years with current employer were grouped into ranges (for example, 0-24, 25-49 for income) to make patterns easier to see
+- Confirmed default rates fall between 0% and 100% after fixing pivot calculations (averaging the 0/1 `default` field instead of summing or counting it)
+- The original file is kept unchanged and the analysis was done on a copy
+##
+## Key Findings
+- **Overall default rate is about 26%** among the 700 borrowers with known outcomes
+- **Debt-to-income is the clearest predictor.** Default rates rise from 10% (ratio under 5) to 79% (ratio 25+)
+- **The risk tiers only identify the worst group.** Severe risk defaults at ~54.5%, while low, moderate, and high tiers all sit near 25%
+- **Most borrowers are in the low tiers.** 58% are low risk and 34% moderate, so the severe tier is only about 2% of the portfolio
+- **Most borrowers have under 10 years with their current employer** (about 63%)
+##
+## Recommendations
+1. **Add debt-to-income to the risk tier model.** It separates borrowers far better than the current tiers
+2. **Recalibrate the low, moderate, and high tiers.** Their default rates are nearly identical, so they don't help with pricing or approval decisions
+3. **Review applicants with a ratio of 25+ more closely**, for example with extra documentation or lower loan limits
+4. **Apply the same checks to the 150 prospective applicants** before approving them
+##
+## Limitations
+- Results show associations, not causes, and some factors overlap (income, debt, and employment move together)
+- The severe tier and the 25+ debt-to-income band are small groups, so their rates are less certain
+- Income is assumed to be in thousands of dollars, and `creddebt`/`othdebt` units are unconfirmed
+- Default rates use only the 700 borrowers with known outcomes
 
 
