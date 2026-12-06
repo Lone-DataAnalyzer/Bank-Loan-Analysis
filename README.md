@@ -11,22 +11,10 @@ Loan defaults cost banks money, but overly strict lending turns away good custom
 ## Dataset 
 This project uses a public dataset from Kaggle by Zahra Zolghadr
 
-Link:https://www.kaggle.com/datasets/zahrazolghadr/bank-loan-cleaned-ver1
+Dataset:https://www.kaggle.com/datasets/zahrazolghadr/bank-loan-cleaned-ver1
 
 This dataset contains 1150 borrowers
-|Column|Description|
-|------|-----------|
-|Age|The age of the borrowers|
-|Education|Years of education|
-|Employment|Years of employment|
-|Address|Years lived at address|
-|Income|Total income made|
-|Debtinc|Total debt to income|
-|Creddebt|Total credit debt|
-|Othdebt|Total debt|
-|Default|Default rate 0/1|
-|Risk tiers|risk of debt gained|
-
+##
 ## Exploratory Dataset
 Before building my models, I explored the dataset to better understand the characteristics.
 - Checked for missing values
